@@ -27,6 +27,12 @@ Prompt library → Controlled paired tests → Response scoring →
 Quality and safety checks → Charts and audit report → Verification plan
 ```
 
+## Visual evidence
+
+![Fairness results by axis](fairness-mirror-capstone/charts/fairness_by_axis.png)
+
+![Fairness results by tool](fairness-mirror-capstone/charts/fairness_by_tool.png)
+
 ## Repository contents
 
 | Path | Purpose |
